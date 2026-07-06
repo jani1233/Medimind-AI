@@ -108,3 +108,6 @@ The system matches user input symptoms with this dataset to provide results.
 
 Contributions are welcome!
 Feel free to fork the repository, raise issues, or submit pull requests.
+
+
+Deploy link: https://medimindai-v2fuhawkkx8btghzvrkbj8.streamlit.app/
